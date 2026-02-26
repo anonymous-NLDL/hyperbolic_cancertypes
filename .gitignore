@@ -1,0 +1,6 @@
+.gwf/
+__pycache__/
+*/__pycache__/
+data/
+PrimaryData/
+*.pth

@@ -1,0 +1,8 @@
+Evaluation results for model test:
+Number of test samples: 6
+Number of samples subsampled due to length >5000: 2
+accuracy: 0.833333
+balanced_accuracy: 0.750000
+precision: 0.666667
+recall: 0.500000
+f1: 0.555556

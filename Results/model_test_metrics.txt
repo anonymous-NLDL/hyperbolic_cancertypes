@@ -1,0 +1,9 @@
+Evaluation results for model model:
+Number of test samples: 21
+Number of subsampled samples (>5000 mutations): 13
+
+accuracy: 0.761905
+balanced_accuracy: 0.600000
+precision: 0.514739
+recall: 0.428571
+f1: 0.453868

@@ -1,0 +1,8 @@
+Evaluation results for model euclidean_model:
+Number of test samples: 492
+Number of samples subsampled due to length >50000: 21
+accuracy: 0.607724
+balanced_accuracy: 0.401183
+precision: 0.363377
+recall: 0.401183
+f1: 0.350870
